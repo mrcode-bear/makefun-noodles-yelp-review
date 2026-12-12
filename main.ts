@@ -7,5 +7,6 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const LINE =
   "★★☆☆☆ Third packet this week at 2:13 a.m., assignment due at nine, and he still ate me from the unwashed mug. The seasoning deserved a better life choice.";
 
+// Gate checked locally with ./test.sh: 154 of 199 characters.
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
